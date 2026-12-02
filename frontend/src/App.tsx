@@ -8,10 +8,12 @@ import Login from "./pages/LoginScreen";
 import Register from "./pages/RegisterScreen";
 
 import { Routes, Route } from "react-router-dom";
+import { Analytics } from "@vercel/analytics/react";
 
 export default function App() {
   return (
-    <Routes>
+    <>
+      <Routes>
       <Route
         path="/login"
         element={
@@ -62,6 +64,8 @@ export default function App() {
           </ProtectedRoute>
         }
       />
-    </Routes>
+      </Routes>
+      <Analytics />
+    </>
   );
 }
